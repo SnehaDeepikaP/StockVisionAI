@@ -290,7 +290,7 @@ with st.sidebar:
         if st.button("📊 Forecasting", key="forecast_nav", use_container_width=True):
             st.markdown(
     """
-    <a href="https://demandforecastingai.streamlit.app/" target="_blank">
+    <a href="https://stockvisionai-forecast.streamlit.app/" target="_blank">
         <button style='font-size: 18px; padding: 10px 20px; border-radius: 10px; background-color: #4CAF50; color: white; border: none; cursor: pointer;'>
             🚀 Launch Demand Forecasting Dashboard
         </button>
@@ -303,7 +303,7 @@ with st.sidebar:
         if st.button("📦 Inventory", key="inventory_nav", use_container_width=True):
             st.markdown(
     """
-    <a href="https://inventorymanagementai.streamlit.app/" target="_blank">
+    <a href="https://stockvisionai-inventory.streamlit.app/" target="_blank">
         <button style='font-size: 18px; padding: 10px 20px; border-radius: 10px; background-color: #4CAF50; color: white; border: none; cursor: pointer;'>
             🚀 Launch Inventory Management Dashboard
         </button>
@@ -317,7 +317,7 @@ with st.sidebar:
         if st.button("💰 Pricing", key="pricing_nav", use_container_width=True):
             st.markdown(
     """
-    <a href="https://pricingoptimizationai.streamlit.app/" target="_blank">
+    <a href="https://stockvisionai-pricing.streamlit.app/" target="_blank">
         <button style='font-size: 18px; padding: 10px 20px; border-radius: 10px; background-color: #4CAF50; color: white; border: none; cursor: pointer;'>
             🚀 Launch Pricing Optimization Dashboard
         </button>
